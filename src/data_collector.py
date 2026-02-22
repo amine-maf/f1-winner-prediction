@@ -26,7 +26,7 @@ _ROOT       = os.path.dirname(_HERE)          # 06_gp_winner_prediction/
 RAW_DIR     = os.path.join(_ROOT, "data", "raw")
 OUTPUT_PATH = os.path.join(_ROOT, "data", "f1_dataset.parquet")
 
-SEASONS = list(range(2018, 2024))   # 2018 – 2023
+SEASONS = list(range(2018, 2025))   # 2018 – 2024
 
 STREET_CIRCUITS = [
     "Monaco", "Azerbaijan", "Singapore",
