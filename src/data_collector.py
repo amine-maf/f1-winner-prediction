@@ -56,7 +56,7 @@ def _load_csvs():
     return races, results, qualifying, drivers, constructors, circuits, status
 
 def build_dataset() -> pd.DataFrame:
-    print("📂 Loading Kaggle CSV files…")
+    print(" Loading Kaggle CSV files…")
     races, results, qualifying, drivers, constructors, circuits, status = _load_csvs()
 
     races = races[races["year"].isin(SEASONS)].copy()
@@ -143,7 +143,7 @@ def build_dataset() -> pd.DataFrame:
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     df.to_parquet(OUTPUT_PATH, index=False)
 
-    print(f"\n✅ Dataset saved → {OUTPUT_PATH}")
+    print(f"\n Dataset saved → {OUTPUT_PATH}")
     print(f"   Shape:   {df.shape}")
     print(f"   Seasons: {sorted(df['Year'].unique())}")
     print(f"   Races:   {df['EventName'].nunique()} unique events")

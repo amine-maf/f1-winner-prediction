@@ -173,34 +173,34 @@ def build_features(df: pd.DataFrame) -> pd.DataFrame:
     Apply the full feature engineering pipeline in the correct order.
     All temporal features respect leakage-free ordering.
     """
-    print("🔧 Running feature engineering pipeline...")
+    print(" Running feature engineering pipeline...")
 
     df = add_grid_features(df)
-    print("  ✅ Grid features")
+    print("   Grid features")
 
     df = add_driver_form(df)
-    print("  ✅ Driver rolling form")
+    print("   Driver rolling form")
 
     df = add_team_form(df)
-    print("  ✅ Team rolling form")
+    print("   Team rolling form")
 
     df = add_team_reliability(df)
-    print("  ✅ Team reliability")
+    print("   Team reliability")
 
     df = add_championship_standing(df)
-    print("  ✅ Championship standings")
+    print("   Championship standings")
 
     df = add_quali_trend(df)
-    print("  ✅ Qualifying trend")
+    print("   Qualifying trend")
 
-    print("  ⏳ Circuit history (this may take a few minutes)...")
+    print("   Circuit history (this may take a few minutes)...")
     df = add_circuit_history(df)
-    print("  ✅ Circuit history")
+    print("   Circuit history")
 
     numeric_cols = df.select_dtypes(include=[np.number]).columns
     df[numeric_cols] = df[numeric_cols].fillna(df[numeric_cols].median())
 
-    print(f"\n✅ Feature engineering complete. Shape: {df.shape}")
+    print(f"\n Feature engineering complete. Shape: {df.shape}")
     return df
 
 FEATURE_COLS = [

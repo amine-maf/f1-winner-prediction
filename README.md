@@ -1,10 +1,10 @@
-# 🏎️ F1 Grand Prix Winner Prediction
+#  F1 Grand Prix Winner Prediction
 
 A **production-grade ML pipeline** to predict the winner of each Formula 1 Grand Prix, designed to showcase Data Scientist skills for F1 team applications.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 06_gp_winner_prediction/
@@ -66,7 +66,7 @@ All features computed exclusively from **past data**, strictly respecting tempor
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ```bash
 # 1. Activate environment
