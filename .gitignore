@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.parquet
+*.csv
+data/
+models/*.pkl
+.ipynb_checkpoints/
+append_conclusions.py
+append_03.py
+clean_comments.py
+update_conclusion_03.py
